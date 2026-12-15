@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "enterprise-assets": {
+      "command": "C:/Users/Admin/OneDrive/Рабочий стол/AssetManagement/mcp-server/venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/Admin/OneDrive/Рабочий стол/AssetManagement/mcp-server/server.py"
+      ],
+      "cwd": "C:/Users/Admin/OneDrive/Рабочий стол/AssetManagement/mcp-server",
+      "env": {
+        "DATABASE_URL": "sqlite:///C:/Users/Admin/OneDrive/Рабочий стол/AssetManagement/backend/data.db"
+      }
+    }
+  }
+}

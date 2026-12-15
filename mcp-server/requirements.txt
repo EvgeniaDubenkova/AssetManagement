@@ -1,0 +1,4 @@
+mcp[cli]>=1.6,<2
+sqlalchemy>=2.0.35
+pydantic>=2.9
+pytest>=8
